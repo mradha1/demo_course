@@ -1,1 +1,1 @@
-# demo_course
+# main file
